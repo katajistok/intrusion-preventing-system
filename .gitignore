@@ -1,0 +1,16 @@
+# Models / ML artifacts
+*.onnx
+*.tar
+*.pt
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+
+# Env / secrets
+.env
+.env.*
+
+# OS
+.DS_Store
