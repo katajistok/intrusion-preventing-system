@@ -8,7 +8,7 @@
 
 ---
 
-This project is a **proof-of-concept intrusion-prevention system** built using a modular microservice architecture.
+This project is a **proof-of-concept intrusion-prevention system** built using a modular microservice architecture.  
 It demonstrates how a standard webcam, local GPU acceleration, and containerized services can work together to:
 
 - Detect intruders
@@ -58,7 +58,7 @@ flowchart LR
 
     CAM[(Webcam)]
     SPK[(Speakers)]
-    NIM[NVIDIA NIM (Gemma-3-1B-IT)]
+    NIM["NVIDIA NIM<br/>Gemma-3-1B-IT"]
 
     CAM --> VS
     VS -->|Detection Events| DS
@@ -207,7 +207,7 @@ docker compose down
 
 ## Security Notes
 
-⚠️ Proof-of-concept only
+⚠️ **Proof-of-concept only**
 
 - Containers run as root
 - No authentication or TLS
